@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <style>
+        #box{
+            border: 2px solid black;
+            height: auto;
+            width: 300px;
+            margin-left: 30px;
+            margin-top: 60px;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+    </style>
+</head>
+<body>
+    <div id="box">
+    <form >
+        1st Number: <input type="text" id="firstnumber"> <br><br>
+        2nd Number: <input type="text" id="secondnumber"> <br><br>
+        <input type="button" onclick="add()" value="Add">
+        <input type="button" onclick="substract()" value="Substract">
+        <input type="button" onclick="multiply()" value="Multiply">
+        <input type="button" id="divide" value="Divide">
+    </form>
+    <p>The Result is:
+    <span id="result"></span>
+    </p>
+    </div>
+    <script>
+        function add(){
+            num1 = document.getElementById('firstnumber').value
+            num2 = document.getElementById('secondnumber').value
+
+            document.getElementById('result').innerHTML =  Number(num1)+Number(num2)
+        }
+
+        function substract(){
+            num1 = document.getElementById('firstnumber').value
+            num2 = document.getElementById('secondnumber').value
+
+            document.getElementById('result').innerHTML =  num1-num2
+        }
+
+        function multiply(){
+            num1 = document.getElementById('firstnumber').value
+            num2 = document.getElementById('secondnumber').value
+
+            document.getElementById('result').innerHTML =  num1*num2
+        }
+
+        document.getElementById('divide').addEventListener('click', function divide(){
+            num1 = document.getElementById('firstnumber').value
+            num2 = document.getElementById('secondnumber').value
+
+            document.getElementById('result').innerHTML =  num1/num2
+        })
+    </script>
+</body>
+</html>

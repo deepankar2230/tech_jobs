@@ -1,0 +1,13 @@
+#d{
+    height: 300px;
+    width: 450px;
+    border: 2px solid black;
+    background-color: burlywood;
+    box-shadow: 50px 50px 30px 5px grey;
+}
+
+#d > img{
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}

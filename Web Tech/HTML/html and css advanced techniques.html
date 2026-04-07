@@ -1,0 +1,219 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <title>js</title>
+</head>
+<body>
+
+<script src="script.js"></script>
+
+</body>
+</html> -->
+
+
+
+
+<!-- 
+HTML------HyperText Markup language(used to structure your web pages)
+HTML uses tags
+tags tell the browse what content it is -->
+
+<!-- <html>
+    <head>
+        <title>my first web page</title>
+    </head>
+
+<body>
+    <h1>hello world</h1>
+    <p> this is my first HTML page</p>
+
+</body>
+</html> -->
+<!-- 
+tag is a keyword inside angle bracketes<>
+ex:<tagname>content</tagname> -->
+
+<!-- <h1>-<h6>------------heading tags
+<p>------------------paragraph tag
+<div>----------------container tag
+<br>-----------------line break tag
+<hr>-----------------horizontal line tag -->
+
+<!-- HTML ATTRIBUTES -->
+ <!-- attribute gives extra information to a tag -->
+  <!-- ex:<tag attribute="value">content</tag> -->
+
+  <!-- id-------------unique identifier
+  class----------group of elements
+  style----------inline css
+  src-----------image source
+  href---------link or url
+  alt----------image description -->
+
+  <!-- <p id="para1" class="text">hello html</p> -->
+
+
+    <!-- HTML forms -->
+   <!-- <input>
+   <button>
+    <label> -->
+<!-- 
+forms are used to collect user input -->
+<!-- common form elements:
+input
+label
+button
+select -->
+
+
+  <!-- <form>
+    <label>name:</label>
+    <input type="text" placeholder="enter your name"><br><br>
+
+    <label>email:</label>
+    <input type ="email" placeholder="enter your email"><br><br>
+
+    <label>password:</label>
+    <input type="password" placeholder="enter your password"><br><br>
+
+    <button type="submit">submit</button>
+</form> -->
+
+
+<!-- 
+semantic elements -->
+<!-- semantic elements are used to describe the meaning of the content -->
+
+<!-- <div></div>(non-semantic)
+<header></header><footer></footer>(semantic) -->
+
+<!-- <header>--------------top section
+<nav>-----------------navigation
+<main>----------------main content
+<footer>--------------bottom section -->
+
+<!-- CSS------CASCADING STYLE SHEETS(USED TO STYLE WEB PAGES) -->
+<!-- colors
+fonts
+position
+layouts
+spacings
+animations -->
+
+<!-- <p style="color:green;">pythonfullstack</p> -->
+
+<!-- color-----------text color
+background color------background
+font-size-------------text size
+margin----------------outer space
+border-----------------element border
+padding---------------inner space -->
+
+
+<!-- // advanced css techniques
+1.responsive design(what & why)
+2.flexbox(easy layout)
+3.css grid(page layout)
+4.transitions and animations(effects) -->
+
+<!-- 1.responsive design(what & why) -->
+ <!-- the website should look good in all devices like mobiles,laptops,tabs
+  css would helps do this automatically -->
+
+<!-- 2.flexbox(easy layout)
+flexbox arranges items in one direction
+row(left------right)
+column(top-----bottom) -->
+
+<!-- // example -->
+<!-- <div class="container">
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+    <div class="box">Box 3</div>
+</div> -->
+
+
+<!-- 3.css grid(page layout)
+grid is used to create a full page layout
+rows and columns
+header,sidebar,content,footer -->
+
+<!-- example -->
+
+<!-- <div class="grid">
+    <div class="item">item 1</div>
+    <div class="item">item 2</div>
+    <div class="item">item 3</div>
+</div> -->
+<!-- desktop-------many columns
+mobile-------single column -->
+
+<!-- 4.transitions and animations(effects)
+transitions-----smooth change
+
+without transisition------sudden change
+with tarnsisition---------smooth change -->
+
+
+<!-- // final example  -->
+
+<html>
+    <head>
+        <style>
+            body {
+                font-family: Arial;
+            }
+            .page{
+                display:grid;
+                grid-template-columns: 1fr 3fr;
+            }
+            .header {
+                background: darkblue;
+                color: white;
+                padding: 10px;
+                animation: slideDown 1s;
+
+            }
+            .cards {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+            .card {
+                flex: 1 1 150px;
+                background:lightblue;
+                padding: 20px;
+                transition: transform 0.2s;
+            }
+            .card:hover {
+                transform: scale(1.05);
+            }
+            @keyframes  slideDown {
+                from {
+                    opacity: 0;transform: translateX(-20px);}
+                    to {opacity: 1;transform: translateY(0);}
+                }
+            @media(max-width:600px) {
+                .page {
+                    grid-template-columns: 1fr;
+                }
+            }
+
+        </style>
+    </head>
+    <body>
+        <header>
+            <h2> simple css example</h2>
+        </header>
+        <div class="page">
+            <aside>sidebar</aside>
+
+            <main class ="cards">
+                <div class="card">card 1</div>
+                <div class="card">card 2</div>
+                <div class="card">card 3</div>
+            </main>
+        </div>
+        </div>
+    </body>
+</html>
